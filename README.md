@@ -33,16 +33,14 @@ sudo apt-get update && sudo apt-get install google-cloud-cli -y
 gcloud init
 ```
 
-🖥️ Visual Interface (The Green Screen)
+## 🖥️ Visual Interface (The Green Screen)
 ターミナルを「Pip-Boyグリーン」に染めるための設定案。
 
-Color: #18FF62
+* **Color:** `#18FF62`
+* **Font:** `Courier` or `Pixel Typeface`
 
-Font: Courier or Pixel Typeface
-
-🔗 Connected Logs (関連記録)
+## 🔗 Connected Logs (関連記録)
 私のサバイバル戦略の全貌については、noteでも発信しています。
 
-masa_cloud (note)
-
-GCP×実務活用報告 (はてなブログ)
+* [masa_cloud (note)](https://note.com/masa_cloud)
+* [GCP×実務活用報告 (はてなブログ)](https://musaco-life.hatenablog.com/)
